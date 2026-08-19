@@ -1,0 +1,5 @@
+Huffman coding is a data compression algorithm.
+Huffman coding uses a binary tree.
+The algorithm uses frequencies to generate codes.
+Frequently occurring symbols receive shorter codes.
+Less frequently occurring symbols receive longer codes.
